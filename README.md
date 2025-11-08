@@ -219,7 +219,7 @@ cd basic-agent
 - 📢 **Announce new code camps** and workshops
 - 🤝 **Collaborate** on AI projects
 
-**[Join The Halls Discord Server →](https://discord.gg/your-invite-link)**
+**[Join The Halls Discord Server →](https://discord.gg/DCHxRuJeu3)**
 
 > *The Halls is our home for AI discussions, code camps, and community learning. Whether you're just starting or building production agents, you'll find supportive developers ready to help.*
 
